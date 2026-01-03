@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <title>Personal Portfolio</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+        <style>
+            *{
+                margin : 0;
+                padding : 0;
+            }
+            body{
+                background-color: rgb(0, 0, 33);
+                color: white;
+                font-family: 'Poppins', sans-serif;
+            }
+            .left{
+                font-size: 1.5em;
+            }
+            nav{
+                display : flex;
+                justify-content : space-around;
+                align-items: center;
+                height: 90px;
+                background-color: rgb(20, 20, 70);
+            }
+            nav ul
+            {
+                display: flex;
+                justify-content: space around;
+            }
+            
+            nav ul li
+            {
+                list-style: none;
+                margin: 0 26px;
+            }
+
+            nav ul li a
+            {
+                text-decoration: none;
+                color: white;
+            }
+            
+            nav ul li a:hover
+            {
+                color: rgb(153, 153, 230);
+                font-size: 1.02rem;
+            }
+
+            .firstSection{
+                display : flex;
+                justify-content : space-around;
+                align-items: center;
+                margin : 80px 0;
+            }
+            .firstSection > div{
+                width : 30%;
+            }
+            .leftSection{
+                font-size: 2.5em;
+            }
+            .leftSection .btn{
+                padding: 10px;
+                margin: 10px;
+                background-color: #7431bb;
+                color: white;
+                border: 2px  #7431bb;
+                cursor: pointer;
+            }
+            .leftSection .btn a{
+                text-decoration: none;
+                color: white;
+            }
+            .purple{
+                color: purple;
+            }
+            .text-gray{
+                color: gray;
+            }
+            #element{
+                color: purple;
+            }
+            main hr{
+                border: 0;
+                background: #9e9ef0;
+                height: 1.4px;
+                margin: 40px 84px;
+            }
+            .secondSection{
+                max-width: 80vw;
+                margin: 0 0 30px 150px;
+            }
+            .secondSection h1{
+                font-size: 1.9rem;
+            }
+
+            .thirdSection{
+                max-width: 80vw;
+                margin: 0 0 30px 150px;
+            }
+
+            .thirdSection h1{
+                font-size: 1.9rem;
+            }
+
+            .thirdSection ul{
+                margin-top: 20px;
+            }
+
+            .thirdSection ul li{
+                margin-bottom: 20px;
+                font-size: 1.1rem;
+            }
+
+            .fourthSection{
+                max-width: 80vw;
+                margin: auto;
+                height: 50vh;
+            }
+
+            .fourthSection{
+                font-size: 1.2rem;
+            }
+
+            .fourthSection .box{
+                background: white;
+                width: 80vw;
+                height: 2px;
+                margin: 56px 0;
+                display: flex;
+                justify-content: space-around;
+            }
+
+            .fourthSection .vertical{
+                height: 90px;
+                width: 1px;
+                background-color: white;
+                position: relative;
+            }
+
+            /* Icon stays on top */
+            .image-top{
+                width: 23px;
+                position: absolute;
+                top: -32px;
+                left: -11px;
+            }
+
+            /* Title BELOW the line */
+            .vertical-text{
+                position: absolute;
+                top: 100px;   /* below horizontal line */
+                width: 160px;
+                left: -80px;
+                text-align: center;
+                font-size: 14px;
+            }
+
+            /* Description BELOW title */
+            .vertical-desc{
+                position: absolute;
+                top: 140px;
+                width: 160px;
+                left: -80px;
+                text-align: center;
+                font-size: 12px;
+                color: gray;
+                line-height: 1.4;
+            }
+
+            .fifthSection{
+                margin: 0 0 30px 150px;
+            }
+
+            .fifthSection{
+                font-size: 1.2rem;
+            }
+
+            .fifthSection div ul{
+                margin-top: 20px;
+            }
+
+            .fifthSection div ul li{
+                margin-bottom: 10px;
+            }
+
+            .sixthSection{
+                margin: 0 0 30px 150px;
+            }
+            .sixthSection h1{
+                font-size: 1.9rem;
+            }
+            main a{
+                color: #9e9ef0;
+                text-decoration: none;
+            } 
+
+            a:hover{
+                color: rgb(153, 153, 230);
+                font-size: 1.02rem;
+            }
+            .sixthSection div{
+                margin: 10px;
+            }
+
+            .footer{
+                background-color: #181744;
+            }
+
+            .footer
+            {
+                display: flex;
+                padding: 23px 122px;
+                justify-content: space-evenly;
+            }
+
+            .footer ul{
+                list-style: none;
+            }
+
+            .footer > div {
+                width: 223px;
+            }
+
+            footer .footer-rights{
+                color: gray;
+                text-align: center;
+                padding: 10px 0;
+                font-size: 0.9rem;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div class="left">Dhruv's Portfolio</div>
+                <div class="right">
+                    <ul>
+                      <li><a href="/">Home</a></li>
+                      <li><a href="/">About</a></li>
+                      <li><a href="/">Services</a></li>
+                      <li><a href="/">Projects</a></li>
+                      <li><a href="/">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="firstSection">
+                <div class="leftSection">
+                    Hi My Name is <span class="purple">Dhruv</span>
+                    <div>And I am a passionate</div>
+                    <!-- Element to contain animated typing -->
+                    <span id="element"></span>
+                    <div class="buttons">
+                        <button class="btn"><a href="Dhruv Marathe CV (1).pdf   ">Download Resume</a></button>
+                        <button class="btn"><a href="https://github.com/dhruv2802">Visit Github</a></button>
+                    </div>
+                </div>
+                <div class="rightSection"><img src="developer.png" width=400px margin="50px"></div>
+            </section>
+        <hr>
+
+            <section class="secondSection">
+                <span class="text-gray">Who am I</span>
+                <h1>About Me</h1>
+                <p>
+                    Third-year Information Technology student actively seeking internship opportunities, with a strong interest in web
+                    development and machine learning. Hands-on experience in building academic and personal projects, with a focus on practical
+                    problem-solving and clean implementation.. 
+                </p>
+            </section>
+        <hr>
+
+            <section class="thirdSection">
+                <span class="text-gray">What do I do</span>
+                <h1>Eduction</h1>
+                <p>
+                    <ul>
+                        <li>Sinhgad College of Engineering,Pune 
+                            <div>Bachelors of Engineering in Information Technology. (T.Y semester V)</div>
+                            <div>CGPA : 9.27</div>
+                        </li>
+
+                        <li>PVG's Maharashtra Vidyalaya Griha,Sadashiv Peth,Pune
+                            <div>Higher Secondary Education in Science Stream.</div>
+                            <div>Percentage : 81%</div>
+                        </li>
+
+                        <li>Sinhgad Spring Dale Public School, Pune
+                            <div>Delhi Central Board of Secondary School Education,CBSE.</div>
+                            <div>Percentage : 73%</div>
+                        </li>
+                    </ul>
+                </p>
+            </section>
+
+        <hr>
+            <section class="fourthSection">
+                <span class="text-gray">What do I do</span>
+                <h1>Skills Section</h1>
+
+                <div class="box">
+                   <div class="vertical">
+                        <img class="image-top" src="imagedeveloper.png" alt="">
+                        <div class="vertical-text">
+                            Front End Developer
+                        </div>    
+                   <div class="vertical-desc">
+                    Crafting responsive, user-centric digital experiences with clean code and modern frameworks.
+                   </div>
+                   </div>
+
+                  <div class="vertical">
+                        <img class="image-top" src="imagedeveloper.png" alt="">
+                        <div class="vertical-text">
+                            Machine Learning Enthusiast
+                        </div>    
+                   <div class="vertical-desc">
+                   Exploring the intersection of data and intelligence to build predictive models that solve real-world challenges.
+                   </div>
+                  </div>
+
+                <div class="vertical">
+                        <img class="image-top" src="imagedeveloper.png" alt="">
+                        <div class="vertical-text">
+                            Social Media Manager
+                        </div>    
+                   <div class="vertical-desc">
+                    Navigating the pulse of digital trends to help brands connect authentically with their audience.
+                   </div>
+                </div>
+
+                <div class="vertical">
+                        <img class="image-top" src="imagedeveloper.png" alt="">
+                        <div class="vertical-text">
+                            Video Editing   
+                        </div>    
+                   <div class="vertical-desc">
+                    Transforming raw footage into cinematic experiences that capture attention and evoke emotion.
+                   </div>
+                </div>
+
+                <div class="vertical">
+                        <img class="image-top" src="imagedeveloper.png" alt="">
+                        <div class="vertical-text">
+                            HTML Developer
+                        </div>    
+                   <div class="vertical-desc">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                   </div>
+                </div>
+                </div>  
+            </section>
+            
+        <hr>
+            <section class="fifthSection">
+                <span class="text-gray">What have I Done</span>
+                <h1>Experience</h1>
+                <div>Social Media & Outreach Member - Google Developers Group on Campus SCOE, Pune (Sept-2025 to Present)
+                    <ul>
+                        <li>Managing social media presence to boost engagement and brand visibility for the GDGocSCOE.</li>
+                        <li>Led outreach initiatives to connect with student communities,supported event logistics through online coordination and real-time social updates.</li>
+                        <li>Helped onboard new members by maintaining clear communication and announcements.</li>
+                        <li>Designed promotional creatives, captions, and content calendars for GDG events.</li>
+                        <li>Coordinated with core team members to align event messaging, branding, and timelines.</li>
+                    </ul>
+                </div>
+            </section>
+        <hr>
+            <section class="sixthSection">
+                <span class="text-gray">What have I Achieved</span>
+                <h1>Achievements</h1>
+                <div><li>ZONAL LEVEL QUALIFICATION at AVISHKAR COMPETITON 2025 successfully progressed to the University Level.</li></div>
+                <div><li>ACADAMIC EXECELLENCE AWARDEE for Scoring 9.36 SGPA in Sem-IV and 9.1 CGPA in Seconnd Year</li></div>
+            </section>
+            
+        </main>
+
+        <footer>
+            <div class="footer">
+                <div class="first">
+                    <h3>Dhruv's Portfolio</h3>
+                </div>
+                <div class="second">
+                    <ul>
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>Services</li>
+                        <li>Projects</li>
+                        <li>Contact</li>
+                    </ul>
+                </div>
+
+                <div class="third">                    
+                    <ul>
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>Services</li>
+                        <li>Projects</li>
+                        <li>Contact</li>
+                    </ul>
+                </div>
+
+                <div class="fourth">                    
+                    <ul>
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>Services</li>
+                        <li>Projects</li>
+                        <li>Contact</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-rights">
+                <p>&copy; 2024 Dhruv's Portfolio. All rights reserved.</p>
+            </div>
+        </footer>
+
+
+        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+        <!-- Setup and start animation! -->
+        <script>
+            var typed = new Typed('#element', {
+            strings: ['Web Developer','Machine Learning Enthusiast','Social Media Manager','Video Editor'],
+            loop: true,
+            typeSpeed: 50,
+            });
+        </script>
+    </body>
+</html>
